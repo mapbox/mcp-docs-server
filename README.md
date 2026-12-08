@@ -1,5 +1,10 @@
 # Mapbox MCP Documentation Server
 
+> [!IMPORTANT]
+> **This repo moved to [mapbox/mcp-server](https://github.com/mapbox/mcp-server/tree/main/servers/docs), in `servers/docs`.** It's archived and read-only. Open issues and pull requests there.
+>
+> Nothing changes for users: the npm package `@mapbox/mcp-docs-server`, the MCP Registry entry and the hosted endpoint are the same. Releases come from the monorepo, starting with 0.4.1 (tag `mcp-docs-server@v0.4.1`). The full history came along with its commit SHAs (mapbox/mcp-server#347).
+
 A [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server that gives AI assistants instant access to Mapbox documentation and reference materials — **no Mapbox access token required**.
 
 ## Quick Start
